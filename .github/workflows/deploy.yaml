@@ -1,4 +1,7 @@
+name: Build and redeploy
+
 on:
+  workflow_dispatch:
   push:
     branches: 
       - deploy
